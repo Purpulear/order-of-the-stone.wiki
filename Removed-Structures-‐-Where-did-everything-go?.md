@@ -17,4 +17,12 @@ The blaze rods are still important for crafting [Eye of Ender](https://minecraft
 ### - Nether Wart
 Nether wart has replaced the Ender Pearls in the Piglin Bartering loot-table. Making them a bit of rare trade. But once you have some you can continue to grow more in soul sand.
 
+## Strongholds
+Another important structure. End Portal Frames are now craftable with **3 Sandstone, 3 Emeralds and 2 Diamonds** each. Totaling 36 Sandstone and Emeralds and 24 Diamonds for a complete portal.
+End Portal Frames still require Eyes of Ender to complete. And must be **placed facing inwards from the center**.
+Do not worry about where you place these, as they are now mineable and moveable with diamond or above tier pickaxes. They take a very long time to mine however.
 
+## End Cities and Ships
+Shulkers themselves unfortunately do not spawn naturally at the moment due to their block like nature and despawning rules. This is subject to change tho. 
+Do not fret however, as Shulker Shells are now craftable with 5 Popped Chorus Fruit.
+Elytras are also craftable with Chorus Fruit and Phantom Membranes. Phantoms no longer spawning in the overworld by default. Making all the resources obtainable in the End Dimension.
