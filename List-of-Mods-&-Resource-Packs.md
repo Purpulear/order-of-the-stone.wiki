@@ -1,4 +1,4 @@
-### Work in Progress Page
+# Work in Progress Page
 
 Here is a list of mods organized into server and client side. Client side mods aren't necessary to host a server. 
 All mods are hosted on the Modrinth System.
