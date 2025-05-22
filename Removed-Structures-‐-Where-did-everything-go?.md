@@ -5,8 +5,6 @@ However, Crying Obsidian no longer generates in the world. So, you will have to 
 ## Villages
 While there are no villages, **Villagers** however can be obtained through the usual method of [curing zombie villagers](https://minecraft.wiki/w/Tutorial:Curing_a_zombie_villager). Allowing players to create their own villagers later on in the game.
 
-See the section about the nether fortress for more information about nether wart and blaze rods.
-
 ## Nether Fortresses
 Perhaps one of the most important structures to lose. Nether Fortress usually provided players with access to the Wither, Potions, and the End Portal. Here is where they all went:
 ### - Wither Skeletons
@@ -26,3 +24,34 @@ Do not worry about where you place these, as they are now mineable and moveable 
 Shulkers themselves unfortunately do not spawn naturally at the moment due to their block like nature and despawning rules. This is subject to change tho. 
 Do not fret however, as Shulker Shells are now craftable with 5 Popped Chorus Fruit.
 Elytras are also craftable with Chorus Fruit and Phantom Membranes. Phantoms no longer spawning in the overworld by default. Making all the resources obtainable in the End Dimension.
+
+## Ocean Monuments
+Guardians now occasionally spawn in any **Deep** Ocean biome. When struck by lightning they turn into Elder guardians.
+
+## Archeology Related Structures
+All Pottery sherds are now crafted at a smithing table using a brick, flint and corresponding item to the pattern.
+Sniffers now spawn naturally in Sparse Jungle biomes and have a chance to sniff up the Relic Music Disc
+
+## Armor Trims
+All armor trims are now rarely dropped by mobs associated with their look and original origins. They also require a player kill to drop, so they will not drop in mob farms.
+Here is a list of the mobs that drop armor trims:
+* Sentry - Vindicators
+* Vex - Evokers
+* Wild - Zombies
+* Coast - Drowned
+* Dune - Husk
+* Tide - Elder Guardians
+* Snout - Zombified Piglins
+* Rib - Wither Skeletons
+* Eye - Endermen
+* Spire - Shulkers*
+* Ward - Witch
+* Silence - Wardens (100% chance)
+
+One of the following 4 will always be dropped by the Wither along with the Netherite Smithing Template:
+* Wayfinder
+* Raiser
+* Shaper
+* Host
+
+Shulker spawn eggs can be obtained with an infusion pedestal setup. Allowing Spire to be obtainable*
